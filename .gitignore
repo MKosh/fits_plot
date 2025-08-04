@@ -1,0 +1,7 @@
+.cache/
+build/
+debug/
+compile_commands.json
+external/cfitsio/
+external/glfw-3.4/
+external/glad_debug/
